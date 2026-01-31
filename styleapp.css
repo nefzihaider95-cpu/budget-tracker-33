@@ -1,0 +1,185 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Body ===== */
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: linear-gradient(135deg, #eef2f3, #dfe9f3);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== App Container ===== */
+.app {
+  background: #ffffff;
+  width: 100%;
+  max-width: 420px;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+/* ===== Header ===== */
+header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  color: #2c3e50;
+  margin-bottom: 5px;
+}
+
+header p {
+  color: #7f8c8d;
+  font-size: 14px;
+}
+
+/* ===== Balance ===== */
+.balance {
+  background: #2c3e50;
+  color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.balance h3 {
+  font-size: 28px;
+  margin-top: 10px;
+}
+
+/* ===== Summary ===== */
+.summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.summary div {
+  flex: 1;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.income {
+  background: #e8f8f0;
+  color: #27ae60;
+}
+
+.expense {
+  background: #fdecea;
+  color: #c0392b;
+}
+
+/* ===== Add Transaction ===== */
+.add-transaction h3 {
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+form input,
+form select {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+form button {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #3498db;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #2980b9;
+}
+
+/* ===== Transactions ===== */
+.transactions {
+  margin-top: 25px;
+}
+
+.transactions h3 {
+  margin-bottom: 10px;
+}
+
+#transaction-list {
+  list-style: none;
+}
+
+#transaction-list li {
+  background: #f9f9f9;
+  padding: 12px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#transaction-list li.income {
+  border-left: 5px solid #27ae60;
+}
+
+#transaction-list li.expense {
+  border-left: 5px solid #c0392b;
+}
+
+#transaction-list button {
+  background: transparent;
+  border: none;
+  color: #c0392b;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ===== Chart ===== */
+.chart {
+  margin-top: 25px;
+}
+
+.chart-bar {
+  margin-bottom: 10px;
+}
+
+.chart-bar span {
+  font-size: 14px;
+}
+
+.chart-bar div {
+  height: 12px;
+  border-radius: 6px;
+  margin-top: 5px;
+}
+
+#chart-income {
+  background: #27ae60;
+  width: 0;
+}
+
+#chart-expense {
+  background: #c0392b;
+  width: 0;
+}

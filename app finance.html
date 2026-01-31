@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Budget Tracker</title>
+  <link rel="stylesheet" href="styleapp.css">
+
+</head>
+<body>
+
+  
+  <div class="app">
+    <script src="app.js"></script>
+
+
+    
+    <header>
+      <h1>💰 Budget Tracker</h1>
+      <p>Suivez vos revenus et dépenses</p>
+    </header>
+
+    
+    <section class="balance">
+      <h2>Solde Total</h2>
+      <h3 id="balance">0 DT</h3>
+    </section>
+
+    
+    <section class="summary">
+      <div class="income">
+        <h4>Revenus</h4>
+        <p id="income">0 DT</p>
+      </div>
+
+      <div class="expense">
+        <h4>Dépenses</h4>
+        <p id="expense">0 DT</p>
+      </div>
+    </section>
+
+    
+    <section class="add-transaction">
+      <h3>Ajouter une transaction</h3>
+
+      <form id="transaction-form">
+        <input type="text" id="description" placeholder="Description" required>
+
+        <input type="number" id="amount" placeholder="Montant" required>
+
+        <select id="type">
+          <option value="income">Revenu</option>
+          <option value="expense">Dépense</option>
+        </select>
+
+        <button type="submit">Ajouter</button>
+      </form>
+    </section>
+
+    
+    <section class="transactions">
+      <h3>Historique</h3>
+
+      <ul id="transaction-list">
+        
+      </ul>
+    </section>
+
+    
+    <section class="chart">
+      <h3>Statistiques</h3>
+
+      <div class="chart-bar income-bar">
+        <span>Revenus</span>
+        <div id="chart-income"></div>
+      </div>
+
+      <div class="chart-bar expense-bar">
+        <span>Dépenses</span>
+        <div id="chart-expense"></div>
+      </div>
+    </section>
+
+  </div>
+
+</body>
+</html>
